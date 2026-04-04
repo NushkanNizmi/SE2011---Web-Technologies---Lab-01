@@ -1136,13 +1136,9 @@ Before submission, make sure:
 *   the project is uploaded to GitHub properly
 
 
-## 20. Submission reminder
-------------------------
+## Good luck!
+-------------
 
-Before submission, make sure:
-
-*   your HTML file works
-*   the images are included
-*   the final task is completed
-*   the file names are correct
-*   the project is uploaded to GitHub properly
+You’ve completed the HTML lab sheet!  
+Good luck with your CSS and JavaScript labs.  
+Keep learning and experimenting!
