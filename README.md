@@ -1134,3 +1134,15 @@ Before submission, make sure:
 *   the final task is completed
 *   the file names are correct
 *   the project is uploaded to GitHub properly
+
+
+## 20. Submission reminder
+------------------------
+
+Before submission, make sure:
+
+*   your HTML file works
+*   the images are included
+*   the final task is completed
+*   the file names are correct
+*   the project is uploaded to GitHub properly
